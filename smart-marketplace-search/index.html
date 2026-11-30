@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101827" />
+  <title>MarketLens | Smart Marketplace Analytics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">M</span><span>Market<span class="brand-light">Lens</span><small>SMART MARKETPLACE</small></span></a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="nav">
+        <button class="nav-link active" data-page="overview"><span>◫</span> Overview</button>
+        <button class="nav-link" data-page="catalogue"><span>▦</span> Product catalogue</button>
+        <button class="nav-link" data-page="search"><span>⌕</span> Search lab <em>LIVE</em></button>
+        <button class="nav-link" data-page="analytics"><span>▥</span> Analytics</button>
+        <button class="nav-link" data-page="models"><span>⌘</span> Cost models</button>
+        <button class="nav-link" data-page="repro"><span>◷</span> Reproducibility</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="course-card"><div class="course-icon">✦</div><b>Module 01</b><span>Algorithm Engineering</span><small>Session 01 · CO1</small></div>
+        <div class="profile"><div class="avatar">ST</div><div><b>Student workspace</b><small>Project environment</small></div><span class="more">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div><div class="eyebrow">PROJECT WORKSPACE / MODULE 01</div><h1 id="page-title">Overview</h1></div>
+        <div class="top-actions"><span class="status-dot"></span><span class="status-text">Local demo data</span><button class="icon-btn" title="Notifications">♧</button><div class="top-avatar">ST</div></div>
+      </header>
+
+      <section class="page active" id="page-overview">
+        <div class="hero">
+          <div><div class="hero-tag"><span></span> SESSION 01 · COMPUTATIONAL MODELS</div><h2>Search smarter.<br><span>Understand the cost.</span></h2><p>Explore how catalogue search behaves as data grows — from a simple linear scan to hardware-aware cost models.</p><button class="primary-btn" data-go="search">Open search lab <span>↗</span></button></div>
+          <div class="hero-art"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="hero-grid"></div><div class="floating-card"><span class="mini-icon">⌕</span><div><b>Search benchmark</b><small>20 → 2,000 records</small></div><strong>RUN</strong></div><div class="hero-stat"><small>BASELINE ALGORITHM</small><b>O(n)</b><span>Linear search</span></div></div>
+        </div>
+
+        <div class="section-heading"><div><h3>Project snapshot</h3><p>Your baseline catalogue and current experiment status.</p></div><span class="pill"><i></i> Ready to explore</span></div>
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-top"><span>Total products</span><span class="stat-icon blue">▦</span></div><strong id="stat-products">20</strong><small><b>20</b> records in starter fixture</small></article>
+          <article class="stat-card"><div class="stat-top"><span>In-stock laptops</span><span class="stat-icon green">✓</span></div><strong id="stat-stock">8</strong><small>Available for the sample query</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Baseline complexity</span><span class="stat-icon purple">⌁</span></div><strong>O(n)</strong><small>One pass through the catalogue</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Block size</span><span class="stat-icon amber">▤</span></div><strong>4 <small>records</small></strong><small>Configurable simulation setting</small></article>
+        </div>
+
+        <div class="content-grid">
+          <article class="panel focus-panel"><div class="panel-head"><div><h3>Session 01 learning path</h3><p>From correctness to computational cost.</p></div><span class="muted-label">50 MIN CLASS</span></div>
+            <div class="timeline">
+              <div class="timeline-item"><span class="time">05 min</span><div class="timeline-dot done"></div><div><b>Recall & project setup</b><small>Understand the marketplace search problem.</small></div><span class="check">✓</span></div>
+              <div class="timeline-item"><span class="time">15 min</span><div class="timeline-dot"></div><div><b>Concept & design</b><small>RAM, block transfers, PRAM and work–span.</small></div></div>
+              <div class="timeline-item"><span class="time">20 min</span><div class="timeline-dot"></div><div><b>Implementation activity</b><small>Run exact linear search and compare results.</small></div></div>
+              <div class="timeline-item"><span class="time">05 min</span><div class="timeline-dot"></div><div><b>Check results</b><small>Compare IDs with the correctness oracle.</small></div></div>
+              <div class="timeline-item"><span class="time">05 min</span><div class="timeline-dot"></div><div><b>Individual response</b><small>Explain assumptions and observed costs.</small></div></div>
+            </div>
+          </article>
+          <article class="panel query-panel"><div class="panel-head"><div><h3>Starter problem</h3><p>Marketplace search requirement</p></div><span class="query-badge">TASK 01</span></div>
+            <div class="query-code"><span class="code-label">USER REQUEST</span><p>Find all <b>in-stock laptops</b> priced below a given limit.</p><div class="query-condition"><span>Category</span><b>Laptop</b></div><div class="query-condition"><span>Availability</span><b class="green-text">In stock</b></div><div class="query-condition"><span>Maximum price</span><b>₹75,000</b></div></div>
+            <button class="text-btn" data-go="search">Run this query <span>→</span></button>
+          </article>
+        </div>
+      </section>
+
+      <section class="page" id="page-catalogue">
+        <div class="page-intro"><div><h2>Product catalogue</h2><p>Inspect the 20-record starter fixture used by every experiment.</p></div><button class="secondary-btn" id="reset-data">↻ Reset fixture</button></div>
+        <div class="toolbar"><div class="search-input"><span>⌕</span><input id="catalogue-filter" placeholder="Search product, brand or category..." /></div><span class="result-count" id="catalogue-count">20 products</span></div>
+        <div class="panel table-panel"><table><thead><tr><th>PRODUCT</th><th>PRODUCT ID</th><th>CATEGORY</th><th>PRICE</th><th>STOCK</th><th>QUANTITY</th></tr></thead><tbody id="catalogue-body"></tbody></table></div>
+      </section>
+
+      <section class="page" id="page-search">
+        <div class="page-intro"><div><h2>Search lab</h2><p>Run an exact linear scan and verify it against an independent oracle.</p></div><span class="live-pill"><i></i> INTERACTIVE EXPERIMENT</span></div>
+        <div class="experiment-layout">
+          <div class="panel controls-panel"><div class="panel-head"><div><h3>Search configuration</h3><p>Define the marketplace request.</p></div><span class="step-number">01</span></div>
+            <label>PRODUCT CATEGORY</label><select id="category"><option value="Laptop">Laptop</option><option value="All">All categories</option><option value="Monitor">Monitor</option><option value="Phone">Phone</option></select>
+            <label>MAXIMUM PRICE <b id="price-label">₹75,000</b></label><input id="price-limit" type="range" min="20000" max="150000" step="5000" value="75000" />
+            <div class="range-labels"><span>₹20,000</span><span>₹1,50,000</span></div>
+            <label>AVAILABILITY</label><div class="segmented"><button class="segment active" data-stock="true">In stock only</button><button class="segment" data-stock="false">Any stock</button></div>
+            <div class="divider"></div><div class="config-note"><span>ⓘ</span><p>Search checks each record once until the end of the catalogue. The baseline does not use an index or sorting.</p></div>
+            <button class="primary-btn full" id="run-search">Run linear search <span>→</span></button>
+          </div>
+          <div class="results-column">
+            <div class="result-hero panel"><div><span class="muted-label">MATCHING PRODUCTS</span><div class="big-result" id="match-count">—</div><small id="match-subtitle">Run a search to see results</small></div><div class="result-ring"><div><b id="scan-percent">0%</b><small>SCANNED</small></div></div></div>
+            <div class="metrics-grid"><div class="metric panel"><span>Records examined</span><b id="metric-examined">—</b><small>RAM comparisons</small></div><div class="metric panel"><span>Simulated block reads</span><b id="metric-blocks">—</b><small>4 records per block</small></div><div class="metric panel"><span>Elapsed time</span><b id="metric-time">—</b><small>Local browser measurement</small></div></div>
+            <div class="panel table-panel result-table"><div class="panel-head"><div><h3>Search results</h3><p id="result-caption">Matching product records will appear here.</p></div><span class="oracle-status" id="oracle-status">ORACLE PENDING</span></div><table><thead><tr><th>PRODUCT</th><th>ID</th><th>PRICE</th><th>STOCK</th></tr></thead><tbody id="results-body"><tr><td colspan="4" class="empty">No search has been run yet.</td></tr></tbody></table></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="page" id="page-analytics">
+        <div class="page-intro"><div><h2>Real-time analytics</h2><p>Live summary of the current catalogue and the most recent search run.</p></div><span class="live-pill"><i></i> UPDATES ON RUN</span></div>
+        <div class="stats-grid analytics-stats">
+          <article class="stat-card"><div class="stat-top"><span>Catalogue size</span><span class="stat-icon blue">▦</span></div><strong id="a-total">20</strong><small>Current active records</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Available products</span><span class="stat-icon green">✓</span></div><strong id="a-available">14</strong><small>Quantity greater than zero</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Average price</span><span class="stat-icon purple">₹</span></div><strong id="a-average">₹—</strong><small>Across all categories</small></article>
+          <article class="stat-card"><div class="stat-top"><span>Last search matches</span><span class="stat-icon amber">⌕</span></div><strong id="a-matches">—</strong><small>Most recent query result</small></article>
+        </div>
+        <div class="content-grid analytics-grid"><article class="panel"><div class="panel-head"><div><h3>Products by category</h3><p>Catalogue distribution</p></div></div><div id="category-chart" class="bar-chart"></div></article><article class="panel"><div class="panel-head"><div><h3>Stock health</h3><p>Availability across the catalogue</p></div></div><div class="stock-visual"><div class="donut" id="stock-donut"><div><b id="stock-rate">—</b><small>IN STOCK</small></div></div><div class="legend"><span><i class="legend-green"></i> Available <b id="stock-yes">—</b></span><span><i class="legend-grey"></i> Out of stock <b id="stock-no">—</b></span></div></div></article></div>
+        <div class="panel activity-panel"><div class="panel-head"><div><h3>Experiment activity</h3><p>Recent actions in this browser session.</p></div><span class="muted-label">SESSION LOG</span></div><div id="activity-list" class="activity-list"><div class="empty">No experiment activity yet. Run a search to create your first entry.</div></div></div>
+      </section>
+
+      <section class="page" id="page-models">
+        <div class="page-intro"><div><h2>Computational cost models</h2><p>Compare how the same linear scan is described by different models.</p></div><span class="pill"><i></i> BASELINE · O(n)</span></div>
+        <div class="model-grid">
+          <article class="panel model-card"><div class="model-icon blue">∑</div><h3>RAM model</h3><p>Counts basic operations such as record checks and comparisons. Each is treated as constant time.</p><div class="formula">T(n) = c × n</div><div class="model-foot"><span>Primary metric</span><b>Record checks</b></div></article>
+          <article class="panel model-card"><div class="model-icon purple">▤</div><h3>External-memory model</h3><p>Counts data blocks transferred between external storage and memory.</p><div class="formula">I/O(n) = ⌈n / B⌉</div><div class="model-foot"><span>Primary metric</span><b>Block reads</b></div></article>
+          <article class="panel model-card"><div class="model-icon green">⌗</div><h3>Cache-oblivious</h3><p>Studies memory locality without hard-coding a particular cache size or block parameter.</p><div class="formula">Locality-aware</div><div class="model-foot"><span>Primary metric</span><b>Memory transfers</b></div></article>
+          <article class="panel model-card"><div class="model-icon amber">⋈</div><h3>PRAM & work–span</h3><p>Separates total parallel work from the longest dependency path (span).</p><div class="formula">Tₚ ≥ max(W/P, S)</div><div class="model-foot"><span>Primary metrics</span><b>Work & span</b></div></article>
+        </div>
+        <div class="panel simulator"><div class="panel-head"><div><h3>Scale-up simulator</h3><p>Compare estimated costs at three catalogue sizes.</p></div><span class="muted-label">ILLUSTRATIVE MODEL</span></div><div class="sim-controls"><label>BLOCK CAPACITY (B)<input id="block-size" type="number" min="1" max="64" value="4"></label><label>PARALLEL WORKERS (P)<input id="workers" type="number" min="1" max="64" value="4"></label><button class="secondary-btn" id="update-sim">Update estimates</button></div><div class="table-panel"><table><thead><tr><th>INPUT SIZE</th><th>RAM CHECKS</th><th>BLOCK READS</th><th>PARALLEL WORK (W)</th><th>IDEAL SPAN (S)</th></tr></thead><tbody id="model-table"></tbody></table></div><p class="footnote">Assumptions: a full scan examines every record; one block contains B records; parallel partitioning is balanced and has no scheduling or communication overhead. These are analytical estimates, not measured hardware timings.</p></div>
+      </section>
+
+      <section class="page" id="page-repro">
+        <div class="page-intro"><div><h2>Reproducibility</h2><p>Capture the fixture, query parameters and expected-versus-observed output.</p></div><button class="secondary-btn" id="export-report">↓ Export experiment JSON</button></div>
+        <div class="content-grid repro-grid"><article class="panel"><div class="panel-head"><div><h3>Experiment record</h3><p>Artifact: L01_T01</p></div><span class="query-badge">SESSION 01</span></div><div class="record-list"><div><span>Input fixture</span><b>starter-catalogue.json (20 records)</b></div><div><span>Algorithm</span><b>Exact linear search</b></div><div><span>Correctness oracle</span><b>Independent filter</b></div><div><span>Block capacity</span><b id="record-block">4 records</b></div><div><span>Last run</span><b id="record-run">Not executed</b></div><div><span>Oracle validation</span><b id="record-validation">Pending</b></div></div></article><article class="panel"><div class="panel-head"><div><h3>Individual explanation</h3><p>Write your own interpretation of the experiment.</p></div></div><label class="textarea-label">WHAT DID YOU OBSERVE?</label><textarea id="student-notes" placeholder="Example: The linear scan checked all 20 records. With a block capacity of 4, the full-scan estimate is 5 block reads..."></textarea><button class="secondary-btn" id="save-notes">Save explanation locally</button><span id="save-status" class="save-status"></span></article></div>
+        <article class="panel acceptance"><div class="panel-head"><div><h3>Acceptance checklist</h3><p>Evidence required for the session deliverable.</p></div><span class="muted-label">L01_T01</span></div><div class="checklist"><label><input type="checkbox" id="c1"> Input fixture contains 20 product records</label><label><input type="checkbox" id="c2"> Exact linear search implemented and executed</label><label><input type="checkbox" id="c3"> Returned IDs compared with the independent oracle</label><label><input type="checkbox" id="c4"> Operation counts and simulated block reads recorded</label><label><input type="checkbox" id="c5"> Cost-model assumptions explained individually</label></div><div class="progress-track"><div id="check-progress"></div></div><small id="check-count">0 of 5 completed</small></article>
+      </section>
+      <footer>MarketLens <span>·</span> Smart Marketplace Search & Real-Time Analytics <span>·</span> Session 01 baseline</footer>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
